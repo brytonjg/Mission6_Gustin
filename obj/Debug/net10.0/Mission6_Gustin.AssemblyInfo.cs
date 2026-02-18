@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("Mission6_Gustin")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+5a641453a6a4d077ddf58071539f845790806244")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+7d7fa7f7443b21e1e127f70fce41d29a1e0e508c")]
 [assembly: System.Reflection.AssemblyProductAttribute("Mission6_Gustin")]
 [assembly: System.Reflection.AssemblyTitleAttribute("Mission6_Gustin")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

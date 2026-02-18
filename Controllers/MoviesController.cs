@@ -14,7 +14,7 @@ public class MoviesController : Controller
     [HttpGet]
     public IActionResult Create()
     {
-        ViewBag.Ratings = _context.Ratings.ToList();
+        ViewBag.Categories = _context.Categories.ToList();
         return View();
     }
 
@@ -29,8 +29,47 @@ public class MoviesController : Controller
         }
         else
         {
-            ViewBag.Ratings = _context.Ratings.ToList();
+            ViewBag.Categories = _context.Categories.ToList();
             return View(movie);
         }
     }
+
+    public IActionResult Index()
+    {
+        return View(_context.Movies.ToList());
+    }
+
+    [HttpGet]
+    public IActionResult Edit(int id)
+    {
+        var movie = _context.Movies.Find(id);
+        ViewBag.Categories = _context.Categories.ToList();
+        return View(movie);
+    }
+    
+    [HttpPost]
+    public IActionResult Edit(Movie movie)
+    {
+        if (ModelState.IsValid)
+        {
+            _context.Movies.Update(movie);
+            _context.SaveChanges();
+            return RedirectToAction("Index");
+        }
+        else
+        {
+            ViewBag.Categories = _context.Categories.ToList();
+            return View(movie);
+        }
+    }
+    
+    [HttpPost]
+    public IActionResult Delete(int id)
+    {
+        var movie = _context.Movies.Find(id);
+        _context.Movies.Remove(movie);
+        _context.SaveChanges();
+        return RedirectToAction("Index");
+    }
 }
+

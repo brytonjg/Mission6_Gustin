@@ -212,3 +212,4 @@
 /Users/brytongustin/RiderProjects/Mission6_Assignment/Mission6_Gustin/obj/Debug/net10.0/Mission6_Gustin.pdb
 /Users/brytongustin/RiderProjects/Mission6_Assignment/Mission6_Gustin/obj/Debug/net10.0/Mission6_Gustin.genruntimeconfig.cache
 /Users/brytongustin/RiderProjects/Mission6_Assignment/Mission6_Gustin/obj/Debug/net10.0/ref/Mission6_Gustin.dll
+/Users/brytongustin/RiderProjects/Mission6_Assignment/Mission6_Gustin/obj/Debug/net10.0/Mission6_Gustin.sourcelink.json
